@@ -1,0 +1,29 @@
+# File node0.toml
+
+[parity]
+chain = "spec.json"
+base_path = "demo-blockchain"
+
+[network]
+port = 30300
+reserved_peers = "reserved_peer"
+
+[rpc]
+disable = true
+
+[websockets]
+disable = true
+
+[account]
+password = ["node.pwd"]
+
+[mining]
+engine_signer = "0xa66e2f63b849fbc6138e021118e30e4eca6e9d81"
+reseal_on_txs = "none"
+force_sealing = true
+min_gas_price = 952380952381
+
+[footprint]
+tracing = "auto"
+pruning = "archive"
+fat_db = "on"
