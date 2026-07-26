@@ -2,7 +2,7 @@
 
 [parity]
 chain = "spec.json"
-base_path = "demo-blockchain"
+base_path = "zentro-blockchain"
 
 [network]
 port = 30300
@@ -18,10 +18,9 @@ disable = true
 password = ["node.pwd"]
 
 [mining]
-engine_signer = "0xa66e2f63b849fbc6138e021118e30e4eca6e9d81"
+engine_signer = "0x03b725cc5fb99a585ad824deab6caff282f88fb6"
 reseal_on_txs = "none"
 force_sealing = true
-min_gas_price = 952380952381
 
 [footprint]
 tracing = "auto"
