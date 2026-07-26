@@ -1,21 +1,25 @@
 {
-    "name": "Demo",
+    "name": "Zentro",
     "engine": {
         "authorityRound": {
             "params": {
                 "stepDuration": "5",
                 "blockReward": "0xDE0B6B3A7640000",
-                "blockRewardContractAddress": "0x8bB9Ac85e3C646fd607636340B9a1281e277eBB4",
-                "blockRewardContractTransition": 1150,
+                "blockRewardContractAddress": "0xf01F5fDeBCC710b394cDbF0119f16BF8528d6C17",
+                "blockRewardContractTransition": 200,
                 "validators" : {
                     "multi": {
                         "0": {
-                            "list": ["0xa66e2f63b849fbc6138e021118e30e4eca6e9d81"]
+                            "list": ["0x03b725cc5fb99a585ad824deab6caff282f88fb6"]
                         },
-
-                       "1150": {
-                "safeContract": "0xdbE99158f7F6A1eA02cf1ec85206436a9dAD64E8"
+                        "200": {
+                "safeContract": "0x617D8362243C34c3D6f0399998D855963Db03B3d"
                 }
+                 
+
+
+                       
+                 
                  
                 }
 
@@ -27,7 +31,7 @@
         "gasLimitBoundDivisor": "0x400",
         "maximumExtraDataSize": "0x20",
         "minGasLimit": "0x1B58",
-        "networkID" : "0x17DDB",
+        "networkID" : "0x17DD1",
        "eip155Transition": 0,
     "validateChainIdTransition": 0,
     "eip140Transition": 0,
@@ -52,8 +56,9 @@
     "eip1559Transition": "0x65",
     "maxCodeSize": 124576,
     "maxCodeSizeTransition": "0x28d138",
-    "eip1559BaseFeeMaxChangeDenominator": "0xAE9F7BCC00",
-    "eip1559ElasticityMultiplier": "0x2"
+    "eip1559BaseFeeMaxChangeDenominator": "0x8",
+    "eip1559ElasticityMultiplier": "0x2",
+    "eip1559BaseFeeInitialValue": "0x3B9ACA00"
     },
     "genesis": {
         "seal": {
@@ -74,6 +79,6 @@
         "0x0000000000000000000000000000000000000006": { "builtin": { "name": "alt_bn128_add", "activate_at": 0, "pricing": { "linear": { "base": 500, "word": 0 } } } },
         "0x0000000000000000000000000000000000000007": { "builtin": { "name": "alt_bn128_mul", "activate_at": 0, "pricing": { "linear": { "base": 40000, "word": 0 } } } },
         "0x0000000000000000000000000000000000000008": { "builtin": { "name": "alt_bn128_pairing", "activate_at": 0, "pricing": { "alt_bn128_pairing": { "base": 100000, "pair": 80000 } } } },
-        "0xF8Bf50d61a7051293923c136e78667395b62D1B7": { "balance": "1000000000000000000000000000"}
+        "0x200F4f23A1dFF72b86a2660ae9004a4d4bcd8Eab": { "balance": "50000000000000000000000000"}
     }
 }
