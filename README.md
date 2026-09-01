@@ -68,7 +68,7 @@ Run the validator node using:
 
 # Staking ZNTC
 
-To become an active validator, you must stake **ZNTC** by sending it from your **validator address** to the Zentro Consensus Contract.
+To become an active validator, you must stake 20000 **ZNTC** by sending it from your **validator address** to the Zentro Consensus Contract.
 
 ## Consensus Contract
 
